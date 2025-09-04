@@ -201,7 +201,7 @@ class FinancialQueryProcessor:
             
         return "\n\n".join(formatted_context)[:3000]  # Truncate to 3000 chars
 
-    def query(self, question: str, model: str = "llama3-70b-8192") -> Dict:
+    def query(self, question: str, model: str = "llama-3.3-70b-versatile") -> Dict:
         """Process a query and generate an answer with citations"""
         try:
             question_enh = enhanced_query = self._enhance_query(question)
