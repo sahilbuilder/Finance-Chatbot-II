@@ -1,3 +1,4 @@
+import os
 import yfinance as yf
 import pandas as pd
 import numpy as np
@@ -151,5 +152,5 @@ Data:
     }
 
 # Example usage
-GROQ_API_KEY = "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"
+GROQ_API_KEY = os.getenv("GROQ_API_KEY")  # set in your environment or a .env file; never commit keys
 GROQ_MODEL = "llama3-70b-8192"
